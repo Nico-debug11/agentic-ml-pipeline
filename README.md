@@ -1,5 +1,13 @@
 # agentic-ml-pipeline
 
+> A Claude Code plugin that turns a raw export of social-media posts into a written report through six blocks (DATA, EDA, FE, PREP, MODEL, BA), each planned by a manager agent, carried out by worker agents and checked by a gate before the next block starts.
+>
+> The method lives in a Markdown recipe and the control flow in a deterministic orchestrator; workers run fixed Python scripts, so repeated runs give the same artifacts and every choice is logged.
+>
+> Evaluation never lets a creator appear in both training and test, and the final report cannot state anything the model evidence does not support.
+
+![Architecture of the pipeline: the orchestrator, one manager per block, the worker agents, the validation gates and the decision log](docs/pipeline.png)
+
 A Claude Code plugin that runs a complete machine-learning analysis — from a raw export of social-media
 posts to a written report — as a chain of agents kept on rails by plain code.
 
