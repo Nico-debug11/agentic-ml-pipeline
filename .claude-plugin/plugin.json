@@ -1,0 +1,16 @@
+{
+  "name": "agentic-ml-pipeline",
+  "description": "Agentic ML pipeline for social-content performance: a deterministic orchestrator spawns a planner, executors and a validation gate for each block (DATA -> EDA -> FE -> PREP -> MODEL -> BA), reading the methodology from a Markdown recipe and stopping with a diagnosis on any anomaly.",
+  "version": "0.1.0",
+  "author": {
+    "name": "agentic-ml-pipeline authors"
+  },
+  "license": "MIT",
+  "keywords": [
+    "machine-learning",
+    "agents",
+    "workflow",
+    "ordinal-classification",
+    "shap"
+  ]
+}

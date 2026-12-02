@@ -1,0 +1,19 @@
+# The data workspace never goes in the repository: inputs are private, outputs are generated
+pipeline-data/
+output/
+*.zip
+*.parquet
+*.xlsx
+*.csv
+*.joblib
+
+# Optional logos are local
+skills/_shared/assets/
+
+# Python, editors, OS
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+.obsidian/
+.claude/
