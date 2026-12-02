@@ -8,8 +8,8 @@
 
 ![Architecture of the pipeline: the orchestrator, one manager per block, the worker agents, the validation gates and the decision log](docs/pipeline.png)
 
-A Claude Code plugin that runs a complete machine-learning analysis — from a raw export of social-media
-posts to a written report — as a chain of agents kept on rails by plain code.
+Under the hood it is a chain of agents kept on rails by plain code: language models plan and execute
+the work, while a deterministic script decides what runs and when.
 
 The subject is the performance of branded social content (Instagram Stories, Reels, TikTok): which
 characteristics of a post go with higher engagement or conversion, sector by sector. The interesting
