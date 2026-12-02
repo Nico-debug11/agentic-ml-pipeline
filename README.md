@@ -2,7 +2,7 @@
 
 > A Claude Code plugin that turns a raw export of social-media posts into a written report through six blocks (DATA, EDA, FE, PREP, MODEL, BA), each planned by a manager agent, carried out by worker agents and checked by a gate before the next block starts.
 >
-> The method lives in a Markdown recipe and the control flow in a deterministic orchestrator; workers run fixed Python scripts, so repeated runs give the same artifacts and every choice is logged.
+> The method lives in a Markdown recipe and the control flow in a deterministic orchestrator; workers run fixed Python scripts for every computation and every choice is logged, so runs are reproducible and auditable.
 >
 > Evaluation never lets a creator appear in both training and test, and the final report cannot state anything the model evidence does not support.
 
